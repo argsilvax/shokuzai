@@ -24,9 +24,6 @@ Até que uma tigela escapa de sua mão na barraca de cerâmica de Yuki. Ela recu
 
 Dois anos depois, numa única noite, a vila é atacada e Kira é levada. Para encontrá-la, Saitoshi terá de lutar de novo. A pergunta é se ele consegue fazer isso sem voltar a ser o homem que era.
 
-![Saitoshi e Yuki no arrozal](screenshots/historia-arrozal.png)
-![O casamento em Yasuragi](screenshots/historia-casamento.png)
-
 ## O jogo
 
 Shokuzai alterna uma história contada em pinturas de pixel art com fases de ação lateral, rápidas e acrobáticas, em que cada inimigo guarda, esquiva e contra-ataca.
@@ -40,12 +37,7 @@ Shokuzai alterna uma história contada em pinturas de pixel art com fases de aç
 - Combo de espada, defesa, pulo duplo, voadora, shurikens, cipós, passagens para rastejar e pedaços de jade escondidos.
 - Dois espaços de save, comandos reconfiguráveis e suporte a controle.
 
-![Um sonho de guerra](screenshots/sonho-de-guerra.png)
-![Combate no bambuzal](screenshots/combate-bambu.png)
-![Emboscada na floresta](screenshots/emboscada.png)
 ![No meio do bambuzal](screenshots/bambuzal.png)
-![A chegada de Genzō](screenshots/chefe-entrada.png)
-![O duelo sob a tempestade](screenshots/chefe-luta.png)
 
 ## Controles
 
